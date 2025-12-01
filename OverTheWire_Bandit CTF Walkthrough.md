@@ -22,7 +22,7 @@
     3. The file `readme` contains the password. Read its contents using `cat readme`.
 - **Password:** ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913151456.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913151456.png)
 ---
 
 ## Level 1 to Level 2
@@ -38,7 +38,7 @@
     3. The file `-` contains the password. Read its contents using `cat ~/-`.Specifying full directory allowed me to view the dashed filename
 - **Password:** 263JGJPfgU6LtdEvgfWU1XP5yac29mFx
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913152226.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913152226.png)
 ---
 
 ## Level 2 to Level 3
@@ -54,7 +54,7 @@
     3. The file `--spaces in this filename--` contains the password. Read its contents using `cat '/home/bandit2/--spaces in this filename--'`. Specifying full directory allowed me to view the dashed filename with the use of quotes
 - **Password:** MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913153133.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913153133.png)
 
 ---
 
@@ -72,7 +72,7 @@
     3. The file `...Hiding-From-You` contains the password. Read its contents using `cat '...Hiding-From-You'`. Specifying full directory allowed me to view the dashed filename with the use of quotes
 - **Password:** 2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913153818.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913153818.png)
 
 ---
 
@@ -92,7 +92,7 @@
     4. To view the password we used `cat ~/inhere/-file07`  within the inhere directory
 - **Password:** 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913160017.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913160017.png)
 ---
 
 ## Level 5 to Level 6
@@ -111,7 +111,7 @@
     4. To view the password we used `cat maybehere07/.file2`  within the inhere directory
 - **Password:** HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913160810.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913160810.png)
 ---
 ## Level 6 to Level 7
 
@@ -127,8 +127,8 @@
     4. To view the password we used `cat /var/lib/dpkg/info/bandit7.password`.
 - **Password:** morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913171652.png)
-- ![Screenshot](Screenshots/Pasted image 20250913171749.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913171652.png)
+- ![Screenshot](Screenshots/Pasted%20image%2020250913171749.png)
 
 ---
 
@@ -144,7 +144,7 @@
     3. The option we used was `-w`, this enabled us to extract the line containing millionth from the file `grep -w "millionth" data.txt`
 - **Password:** dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913172411.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913172411.png)
 
 ---
 
@@ -160,7 +160,7 @@
     3. To view the password we used `cat data.txt | sort | uniq -u` 
 - **Password:** 4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913173201.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913173201.png)
 
 ---
 
@@ -175,7 +175,7 @@
     2. To view the password we used `strings data.txt | grep "======"`, we did this due to the description which stated the password has several `=` so we used grep to match anything that had several =
 - **Password:** FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913215702.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913215702.png)
 
 ---
 
@@ -192,7 +192,7 @@
     3. As stated the password is encoded in order to decode it we use the option `-d` with the base command so we used `base64 -d data.txt`, this decoded the encoded message.
 - **Password:** dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913215956.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913215956.png)
 
 ---
 
@@ -209,7 +209,7 @@
     3. Used this command `cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'` to fix it and see the password and text in a correct format. It replaces every letter with the letter 13 places ahead in alphabet.
 - **Password:** 7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913220621.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913220621.png)
 
 ---
 
@@ -230,7 +230,7 @@
     5. We kept decompressing the file and kept checking what file type it is till we reached and saw it is ASCII text, then we proceeded using `cat` to view the password
 - **Password:** FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913222931.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913222931.png)
 
 ---
 
@@ -249,8 +249,8 @@
     4. To view the password we used `cat /etc/bandit_pass/bandit14`. This showed us the password.
 - **Password:** MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913223851.png)
-- ![Screenshot](Screenshots/Pasted image 20250913223909.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913223851.png)
+- ![Screenshot](Screenshots/Pasted%20image%2020250913223909.png)
 
 ---
 
@@ -266,7 +266,7 @@
     3. We used the command `telnet localhost 30000`, once in we pasted our current password and entered. This provided us with the next level password.
 - **Password:** 8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913224425.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913224425.png)
 
 ---
 ## Level 15 to Level 16
@@ -283,8 +283,8 @@
     3. We used the command `openssl s_client -connect localhost:30001`, once in we pasted our current password and entered. This provided us with the next level password.
 - **Password:** kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913225407.png)
-- ![Screenshot](Screenshots/Pasted image 20250913225423.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913225407.png)
+- ![Screenshot](Screenshots/Pasted%20image%2020250913225423.png)
 ---
 
 ## Level 16 to Level 17
@@ -327,7 +327,7 @@ dxviW8+TFVEBl1O4f7HVm6EpTscdDxU+bCXWkfjuRb7Dy9GOtt9JPsX8MBTakzh3
 vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
 -----END RSA PRIVATE KEY-----
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913231730.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913231730.png)
 ---
 
 ## Level 17 to Level 18
@@ -343,7 +343,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
     3. To see the difference between the files we used `diff passwords.new passwords.old`. That showed us the line changed.
 - **Password:** x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913232624.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913232624.png)
 ---
 
 ## Level 18 to Level 19
@@ -356,7 +356,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
     2. To get the next password we need to use the cat command together with the ssh command as someone has modified **.bashrc** to log you out when you log in with SSH.
 - **Password:** cGWpMaKXVwDUNgPAVJbWYuGHVn9zl3j8
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913233658.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913233658.png)
 ---
 
 ## Level 19 to Level 20
@@ -372,7 +372,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
     3. As we have access now we can cat the file in /etc by running this command `./bandit20-do cat /etc/bandit_pass/bandit20`. This showed us the password
 - **Password:** 0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250913234157.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250913234157.png)
 ---
 
 ## Level 20 to Level 21
@@ -390,7 +390,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
     4. We then pasted our password on the first terminal and sent it. This checked the password and sent us the new password.
 - **Password:** EeoULMCra2q0dSkYj561DX7s1CpBuOBt
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250914130946.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250914130946.png)
 ---
 
 ## Level 21 to Level 22
@@ -409,8 +409,8 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
     4. To find where the password is we display that script using `cat` with the file path and name. our path path was `/tmp/t7O6lds9S0RqQh9aMcz6ShpAoZKF7fgv`. We use the cat command to view its contents and that's the password.
 - **Password:** tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250914131927.png)
-- ![Screenshot](Screenshots/Pasted image 20250914132407.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250914131927.png)
+- ![Screenshot](Screenshots/Pasted%20image%2020250914132407.png)
 ---
 
 ## Level 22 to Level 23
@@ -431,7 +431,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
     5. I used the `cat` command and viewed the new password in the /tmp directory followed by the hash
 - **Password:** 0Zf11ioIjMVN551jX3CmStKLYqjk54Ga
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250914155628.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250914155628.png)
 ---
 
 ## Level 23 to Level 24
@@ -451,7 +451,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
     5. The new password was displayed using cat commnd and the file name with directory.
 - **Password:** gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8
     
-- **Screenshot:**![Screenshot](Screenshots/Pasted image 20250914162604.png)
+- **Screenshot:**![Screenshot](Screenshots/Pasted%20image%2020250914162604.png)
 ---
 ## Level 24 to Level 25
 
@@ -466,7 +466,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
     4. We used the command `for pin in $(seq -w 0000 9999); do echo "gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8 $pin"; done | nc localhost 30002`.Once it got the correct pass and pin it displayed the password.
 - **Password:** iCi86ttT4KSNe1armKiwbQNmB3YJP3q4
     
-- **Screenshot:**![Screenshot](Screenshots/Pasted image 20250914163825.png)
+- **Screenshot:**![Screenshot](Screenshots/Pasted%20image%2020250914163825.png)
 ---
 ## Level 25 to Level 26
 
@@ -483,9 +483,9 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
     5. We then set shell using vim by running `:set shell=/bin/bash` then we did :shell and it worked!
 - **Password:** s0773xxkk0MXfdqOfPRVr9L3jJBUOgCZ
     
-- **Screenshot:**![Screenshot](Screenshots/Pasted image 20250916225104.png)
-- ![Screenshot](Screenshots/Pasted image 20250916225344.png)
-- ![Screenshot](Screenshots/Pasted image 20250916225617.png)
+- **Screenshot:**![Screenshot](Screenshots/Pasted%20image%2020250916225104.png)
+- ![Screenshot](Screenshots/Pasted%20image%2020250916225344.png)
+- ![Screenshot](Screenshots/Pasted%20image%2020250916225617.png)
 ---
 ## Level 26 to Level 27
 
@@ -500,7 +500,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
 
 - **Password:** upsNCc7vzaRDx6oZC6GiR6ERwe1MowGB
     
-- **Screenshot:**![Screenshot](Screenshots/Pasted image 20250916230434.png)
+- **Screenshot:**![Screenshot](Screenshots/Pasted%20image%2020250916230434.png)
 ---
 ## Level 27 to Level 28
 
@@ -516,7 +516,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
     4. We then viewed the contents of the repo and it had a README file, did cat command and password was there.
 - **Password:** Yz9IpL0sBcCeuG7m9uQFt8ZNpS4HZRcN
     
-- **Screenshot:**![Screenshot](Screenshots/Pasted image 20250916231531.png)
+- **Screenshot:**![Screenshot](Screenshots/Pasted%20image%2020250916231531.png)
 ---
 ## Level 28 to Level 29
 
@@ -536,8 +536,8 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
 
 - **Password:** 4pT1t5DENaYuqnqvadYs1oE4QLCdjmJ7
     
-- **Screenshot:**![Screenshot](Screenshots/Pasted image 20250916232225.png)
-- ![Screenshot](Screenshots/Pasted image 20250916232242.png)
+- **Screenshot:**![Screenshot](Screenshots/Pasted%20image%2020250916232225.png)
+- ![Screenshot](Screenshots/Pasted%20image%2020250916232242.png)
 ---
 ## Level 29 to Level 30
 
@@ -557,7 +557,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
 
 - Password: qp30ex3VLz5MDG1n91YowTv4Q8l7CDZL
 
-- **Screenshot:**![Screenshot](Screenshots/Pasted image 20250917130805.png)
+- **Screenshot:**![Screenshot](Screenshots/Pasted%20image%2020250917130805.png)
 ---
 ## Level 30 to Level 31
 
@@ -579,7 +579,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
 
 - **Password:** fb5S2xb7bRyFmAvQYQGEqsbhVyJqhnDy
     
-- **Screenshot:**![Screenshot](Screenshots/Pasted image 20250917131439.png)
+- **Screenshot:**![Screenshot](Screenshots/Pasted%20image%2020250917131439.png)
 ---
 ## Level 31 to Level 32
 
@@ -600,7 +600,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
 
 - **Password:** 3O9RfhqyAlVBEZpVb6LYStshZoqoSx5K
     
-- **Screenshot:**![Screenshot](Screenshots/Pasted image 20250917132413.png)
+- **Screenshot:**![Screenshot](Screenshots/Pasted%20image%2020250917132413.png)
 ---
 ## Level 32 to Level 33
 
@@ -618,7 +618,7 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY= ||
 
 - **Password:** tQdtbs5D5i2vJwkO8mEyYEyTL8izoeJ0
     
-- **Screenshot:** ![Screenshot](Screenshots/Pasted image 20250917133515.png)
+- **Screenshot:** ![Screenshot](Screenshots/Pasted%20image%2020250917133515.png)
 ---
 ## Conclusion
 
